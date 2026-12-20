@@ -1,4 +1,4 @@
 # Atheeq-demo
 This is my first Git Repository.
 <br>
-Author - Atheeq
+Author - Atheeq (Dadu)
